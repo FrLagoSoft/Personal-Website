@@ -49,7 +49,7 @@ export const ME = {
     lead: 'Hello! I am a Venezuelan CS Undergrad studying in FIU. I have built several hardware and software projects, all having their own quirks and unique uses. I hope you enjoy this website, it took me a while to make it!',
     body: [
         'Usually, on a daily basis, I am often just working on my campus job as a Student IT. I manage the deployment and management of lots of Cisco devices, including phones, switches, access points, etc. On available weekends, I build at hackathons.',
-        'Fall 2026 is currently going like this: first place at the BoxLang + AI Hackathon, a podium in the hardware challenge at Knight Hacks IX, and a win at SharkByte. I am going to participate in HackJam this 21st, so be on the lookout for that!',
+        'Fall 2026 is currently going like this: first place at the BoxLang + AI Hackathon, a podium in the hardware challenge at Knight Hacks IX, and a win at SharkByte.',
         'About this site... this site is a board, and every tile that you click on is like a story. Every tile is something I built, shipped, fixed or learned. Open a "parent tile", and then open its "child tile" to see the story behind it.',
     ],
     stack: ['English', 'Spanish', 'French'],
@@ -151,22 +151,6 @@ export const CATEGORIES = [
                 ],
                 stack: ['React Native', 'Expo', 'TypeScript', 'Bluetooth LE', 'Java', 'Spring Boot', 'ESP32', 'Docker'],
                 links: [{ label: 'Source', href: 'https://github.com/FrLagoSoft/Crintx' }],
-            },
-            {
-                // Written from the technical spec. Check it, and add what got built and how it placed.
-                id: 'hackjam',
-                tile: 'HackJam tutor',
-                title: 'HackJam: a security tutor for student code',
-                kicker: 'HackJam 2026',
-                when: 'Nov 2026',
-                lead: 'A tutor that attacks your own project so you learn how to defend it. It scans a student\'s repo, proves which weaknesses are real inside a sandbox, and turns them into a fix-it roadmap.',
-                points: [
-                    'A pipeline of agents: recon, four scanners in parallel, an attack-path planner, a validator, a judge and a teacher.',
-                    'Every attack runs against a throwaway copy of the app with no internet access, never the live site, and only on repos the student owns.',
-                    'Re-running it marks each roadmap item as fixed, still open or regressed.',
-                ],
-                stack: ['Python', 'FastAPI', 'LangGraph', 'Claude', 'Next.js', 'Docker', 'Redis', 'Postgres', 'Semgrep', 'OWASP ZAP'],
-                links: [],
             },
         ],
     },
